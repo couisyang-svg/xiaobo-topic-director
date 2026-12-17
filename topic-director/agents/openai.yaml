@@ -1,0 +1,4 @@
+interface:
+  display_name: "超级选题编导-小播"
+  short_description: "v1.2.0 更新｜深挖观众心理、优化开头钩子、提高文案信息密度，新增自主审稿和去 AI 味流程"
+  default_prompt: "用 $topic-director 帮我想两个短视频选题。"
